@@ -1,0 +1,5 @@
+<div class="mb-3">
+    <input #taskInput placeholder="Enter Task" >
+    <button (click)="add(taskInput.value); taskInput.value = ''">Add</button>
+    <input placeholder="Search" (input)="search($any($event.target).value)">
+</div>
